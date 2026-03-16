@@ -1,0 +1,45 @@
+### Java ###
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.log
+
+### Maven ###
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+.mvn/
+mvnw
+mvnw.cmd
+
+### IntelliJ IDEA ###
+.idea/
+*.iml
+*.iws
+*.ipr
+.settings/
+.classpath
+.project
+
+### Eclipse ###
+.settings/
+bin/
+.metadata/
+.classpath
+.project
+
+### NetBeans ###
+nb-configuration.xml
+nbactions.xml
+
+### Logs ###
+logs/
+*.log
+
+### OS ###
+.DS_Store
+Thumbs.db
